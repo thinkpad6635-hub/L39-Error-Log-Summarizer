@@ -1,5 +1,5 @@
 
-# L39 – Error Log Summarizer
+# L39 – Error Log Summarizer BY Jemisha
 
 ## Problem
 The Error Log Summarizer is a Linux-based project that helps users summarize application log files. It displays INFO, WARN and ERROR messages, shows recent errors, searches for keywords and archives old log files.
